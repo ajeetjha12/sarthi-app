@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sarthi_accessibility_desc">Lets Sarthi press the Send button in WhatsApp after you ask it to send a message. It only acts in WhatsApp and only right after your request.</string>
+</resources>
